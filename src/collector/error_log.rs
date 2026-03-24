@@ -88,6 +88,14 @@ fn parse_envvars(path: &str) -> HashMap<String, String> {
 
 /// Scan a single Apache config file for a global-scope ErrorLog directive.
 /// `depth` is the current Include recursion depth (we allow up to 2 levels).
+pub fn scan_config_for_error_log_pub(
+    path: &str,
+    vars: &std::collections::HashMap<String, String>,
+    depth: usize,
+) -> Option<String> {
+    scan_config_for_error_log(path, vars, depth)
+}
+
 fn scan_config_for_error_log(
     path: &str,
     vars: &HashMap<String, String>,
@@ -199,6 +207,11 @@ fn matches_glob(name: &str, pattern: &str) -> bool {
 // ---------------------------------------------------------------------------
 // File reader
 // ---------------------------------------------------------------------------
+
+/// Public wrapper for use in integration tests.
+pub fn collect_from_path(path: &str) -> Result<ErrorLogData, SourceError> {
+    collect_from_file(path)
+}
 
 fn collect_from_file(path: &str) -> Result<ErrorLogData, SourceError> {
     let mut f = File::open(path).map_err(|e| {

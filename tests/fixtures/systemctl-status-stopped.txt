@@ -1,0 +1,12 @@
+○ apache2.service - The Apache HTTP Server
+     Loaded: loaded (/usr/lib/systemd/system/apache2.service; enabled; preset: enabled)
+     Active: inactive (dead) since Tue 2026-03-24 09:15:00 CET; 3min ago
+       Docs: https://httpd.apache.org/docs/2.4/
+    Process: 925502 ExecStart=/usr/sbin/apachectl start (code=exited, status=0/SUCCESS)
+    Process: 931100 ExecStop=/usr/sbin/apachectl graceful-stop (code=exited, status=0/SUCCESS)
+   Main PID: 925505 (code=exited, status=0/SUCCESS)
+        CPU: 501ms
+
+Mar 24 09:15:00 web01 systemd[1]: Stopping apache2.service - The Apache HTTP Server...
+Mar 24 09:15:00 web01 systemd[1]: apache2.service: Deactivated successfully.
+Mar 24 09:15:00 web01 systemd[1]: Stopped apache2.service - The Apache HTTP Server.

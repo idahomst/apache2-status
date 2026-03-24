@@ -23,6 +23,10 @@ pub fn collect(timeout: Duration) -> Result<SystemctlData, SourceError> {
     parse_systemctl_output(&output)
 }
 
+pub fn parse_systemctl_output_pub(text: &str) -> Result<SystemctlData, SourceError> {
+    parse_systemctl_output(text)
+}
+
 fn parse_systemctl_output(text: &str) -> Result<SystemctlData, SourceError> {
     let mut data = SystemctlData { raw: text.to_string(), ..Default::default() };
 

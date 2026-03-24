@@ -72,6 +72,10 @@ pub fn collect(port: u16, timeout: Duration) -> Result<ModStatusData, SourceErro
     parse_auto_format(&body)
 }
 
+pub fn parse_auto_format_pub(body: &str) -> Result<ModStatusData, SourceError> {
+    parse_auto_format(body)
+}
+
 fn parse_auto_format(body: &str) -> Result<ModStatusData, SourceError> {
     let mut data = ModStatusData { raw: body.to_string(), ..Default::default() };
     let mut kv: HashMap<&str, &str> = HashMap::new();

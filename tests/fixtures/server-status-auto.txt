@@ -1,0 +1,32 @@
+127.0.0.1
+ServerVersion: Apache/2.4.66 (Debian)
+ServerMPM: event
+Server Built: 2026-03-01T13:26:45
+CurrentTime: Tuesday, 24-Mar-2026 10:22:12 CET
+RestartTime: Tuesday, 24-Mar-2026 08:37:12 CET
+ParentServerConfigGeneration: 1
+ParentServerMPMGeneration: 0
+ServerUptimeSeconds: 6300
+ServerUptime: 1 hour 45 minutes
+Load1: 0.47
+Load5: 0.67
+Load15: 0.79
+Total Accesses: 22
+Total kBytes: 16
+Total Duration: 11
+CPULoad: .00666667
+Uptime: 6300
+ReqPerSec: .00349206
+BytesPerSec: 2.60063
+BytesPerReq: 744.727
+BusyWorkers: 3
+GracefulWorkers: 0
+IdleWorkers: 47
+Processes: 2
+Stopping: 0
+ConnsTotal: 5
+ConnsAsyncWaitIO: 0
+ConnsAsyncWriting: 1
+ConnsAsyncKeepAlive: 2
+ConnsAsyncClosing: 0
+Scoreboard: __W_K_W___________W_____________________________....................................................................................................

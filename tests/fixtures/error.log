@@ -1,0 +1,6 @@
+[Tue Mar 24 08:37:12.818678 2026] [mpm_event:notice] [pid 925505:tid 925505] AH00489: Apache/2.4.66 (Debian) configured -- resuming normal operations
+[Tue Mar 24 08:37:12.818939 2026] [core:notice] [pid 925505:tid 925505] AH00094: Command line: '/usr/sbin/apache2'
+[Tue Mar 24 09:01:00.123456 2026] [proxy_http:error] [pid 925507:tid 925507] [client 10.0.0.5:54321] AH01114: HTTP: failed to make connection to backend: 127.0.0.1, referer: https://example.com/
+[Tue Mar 24 09:01:05.234567 2026] [proxy:error] [pid 925507:tid 925507] AH00898: Error reading from remote server returned by /api/slow-endpoint
+[Tue Mar 24 09:02:00.345678 2026] [fcgid:warn] [pid 925508:tid 925508] mod_fcgid: read data timeout in 40 seconds
+[Tue Mar 24 09:05:00.456789 2026] [proxy_http:error] [pid 925507:tid 925507] upstream timed out (110) while reading response header from upstream

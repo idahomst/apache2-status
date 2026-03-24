@@ -1,0 +1,17 @@
+● apache2.service - The Apache HTTP Server
+     Loaded: loaded (/usr/lib/systemd/system/apache2.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-03-24 08:37:12 CET; 1h 45min ago
+       Docs: https://httpd.apache.org/docs/2.4/
+    Process: 925502 ExecStart=/usr/sbin/apachectl start (code=exited, status=0/SUCCESS)
+   Main PID: 925505 (apache2)
+      Tasks: 55 (limit: 37809)
+     Memory: 11.1M (peak: 12M)
+        CPU: 472ms
+     CGroup: /system.slice/apache2.service
+             ├─925505 /usr/sbin/apache2 -k start
+             ├─925507 /usr/sbin/apache2 -k start
+             └─925508 /usr/sbin/apache2 -k start
+
+Mar 24 08:37:12 web01 systemd[1]: Starting apache2.service - The Apache HTTP Server...
+Mar 24 08:37:12 web01 apachectl[925504]: AH00558: apache2: Could not reliably determine the server's fully qualified domain name
+Mar 24 08:37:12 web01 systemd[1]: Started apache2.service - The Apache HTTP Server.

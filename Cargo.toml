@@ -6,6 +6,10 @@ authors = []
 description = "CLI diagnostic utility for Apache2 on Debian/Ubuntu"
 license = "MIT"
 
+[lib]
+name = "apache2_status"
+path = "src/lib.rs"
+
 [[bin]]
 name = "apache2-status"
 path = "src/main.rs"
